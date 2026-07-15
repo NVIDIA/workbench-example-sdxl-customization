@@ -115,7 +115,7 @@ nvidia-pyindex==1.0.9
 oauthlib==3.2.2
 orjson==3.10.18
 overrides==7.7.0
-packaging==23.1
+packaging>=24.0
 pandocfilters==1.5.0
 parso==0.8.3
 peft==0.17.0
